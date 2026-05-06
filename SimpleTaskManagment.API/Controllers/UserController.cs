@@ -61,7 +61,7 @@ namespace SimpleTaskManagment.API.Controllers
             return NoContent();
         }
 
-        [HttpGet("me")]
+        [HttpGet("profile")]
         [Authorize]
         public async Task<IActionResult> GetProfile()
         {
